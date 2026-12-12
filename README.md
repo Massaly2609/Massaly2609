@@ -1,53 +1,55 @@
-<p align="center">
-  <img src="./banniere.svg" alt="Medoune Massaly, sécurité et design UX/UI" width="100%">
-</p>
+<img src="./banniere.svg" alt="Medoune Massaly, développeur full-stack" width="100%">
 
-## Salut, moi c'est Medoune 👋
+## Salut, moi c'est Medoune !
 
-[![Abonnés GitHub](https://img.shields.io/github/followers/Massaly2609?label=Suivre&style=social)](https://github.com/Massaly2609)
-[![Stars Investment Group](https://img.shields.io/badge/Stars%20Investment%20Group-SIG-0d1117?style=flat&logo=github&logoColor=white)](https://github.com/Stars-Investment-Group)
+[![Medoune Massaly](https://img.shields.io/badge/Medoune%20Massaly-ffffff?style=social&logo=github)](https://github.com/Massaly2609) [![Stars Investment Group](https://img.shields.io/badge/Stars%20Investment%20Group-ffffff?style=social&logo=github)](https://github.com/Stars-Investment-Group) [![Suivre](https://img.shields.io/github/followers/Massaly2609?label=Suivre&style=social)](https://github.com/Massaly2609)
 
-- Chez **Stars Investment Group (SIG)**, je m'occupe de la sécurité et du design UX/UI.
-- Mon projet : le **SIG Global Macro Tracker**, un tableau de bord macroéconomique sur l'Afrique de l'Ouest (24 pays, 24 indicateurs).
-- Techstack : `.tsx`, `.ts`, `.css`, `.py` · React, Vite, Tailwind, Chart.js, avec une API NestJS derrière.
-- Je fais en sorte que tout le produit parle français, jusqu'aux virgules des taux.
+- Je suis développeur full-stack, en Master 1 Informatique (Génie logiciel) à l'UASZ, Ziguinchor, Sénégal 🇸🇳
+- En stage chez **Stars Investment Group** : je m'occupe de la sécurité et du design UX/UI du **SIG Global Macro Tracker** 📊
+- Techstack : `.ts`, `.tsx`, `.vue`, `.php`, `.py`, `.java`, `.dart`, `.css`
+- Frameworks : React, Vue, Angular, Laravel, Django, Spring Boot, NestJS, Flutter, Tailwind
+- Mes sites en ligne : [E-paiement Force N](https://e-paiement-force-n-v1.vercel.app) et [AERCD-B](https://aercd-b-app.vercel.app) 🚀
 
----
+### Stage : SIG Global Macro Tracker
 
-### Ce que j'ai fait sur le SIG Global Macro Tracker
+Tableau de bord macroéconomique de l'Afrique de l'Ouest (24 pays, 24 indicateurs). Près de 150 commits sur le frontend, d'août à décembre 2026.
 
-Près de 150 commits sur le frontend, d'août à décembre 2026.
+- **Design** : refonte de toutes les pages, une par une (accueil, indicateurs, marchés, fiche pays, explorateur, comparateur, screener, régions, alertes, rapports, paramètres…), puis de la barre latérale. Chaque page est vérifiée sur téléphone et sur ordinateur, en clair et en sombre.
+- **Sécurité** : audit en 14 points du frontend et du backend, niveaux d'accès (compte et abonnement), connexion en fenêtre.
+- **Données réelles** : exports EDEN de la BCEAO, courbe des taux UMOA-Titres, 22 rendements d'Eurobonds, taux directeurs. 14 des 24 indicateurs viennent aujourd'hui de sources mesurées.
+- **Finitions** : site entièrement en français, boutons Partager, PDF et Enregistrer qui marchent, mise en ligne sur GitHub Pages.
 
-**Refonte de l'interface, page par page**
+### Projets
 
-Accueil, Indicateurs, Marchés, Tracker de politique, Calendrier, Alertes, Watchlist, Rapports, Screener, Régions, Thèmes, Régimes, Comparer, Explorateur de données, fiche pays (six onglets), Paramètres et connexion, puis la barre latérale.
+| Projet | Ce que c'est | Techno |
+| --- | --- | --- |
+| [E-paiement Force N](https://github.com/Massaly2609/E-paiement.force-n-v1) · [site](https://e-paiement-force-n-v1.vercel.app) | Plateforme de paiement pour Force N | React, TypeScript |
+| [AERCD-B](https://github.com/Massaly2609/AERCD-B_app) · [site](https://aercd-b-app.vercel.app) | Site de la maison de l'Amicale des étudiants ressortissants de la commune de Diembering | React, TypeScript |
+| [Izicasa Sénégal](https://github.com/Massaly2609/izicasa-s-n-gal) | Site vitrine de l'agence digitale Izicasa Sénégal | React, Tailwind |
+| [eTontin](https://github.com/Massaly2609/etontin-app-v1) | Gestion de tontines : gérants, participants, cotisations, tirages, rapports | Laravel, Tailwind |
+| [AGBS Blood Bank](https://github.com/Massaly2609/agbs) | Gestion d'une banque de sang, backend et frontend séparés | Django, Docker |
+| [RSM Blood Bank](https://github.com/Massaly2609/RSM-bloodbank) | Application de banque de sang | Laravel |
+| [App RMS](https://github.com/Massaly2609/App-RMS) | Application web en deux parties : API et interface | Laravel, React, TypeScript |
+| [SmartCampus](https://github.com/Massaly2609/smartcampus) | Application web de gestion universitaire | JavaScript |
+| [Todo BLoC & Riverpod](https://github.com/Massaly2609/todo_bloc_riverpod) | Liste de tâches Flutter qui compare deux façons de gérer l'état | Flutter, Dart |
+| [Club sportif UASZ](https://github.com/Massaly2609/java_avance_jpa_swing) | Gestion des membres du club sportif, avec connexion et contrôles de saisie | Java Swing, JPA, PostgreSQL |
+| [Catalogue Angular](https://github.com/Massaly2609/Angular_catalogue) | Catalogue de produits | Angular |
+| [Mon portfolio](https://github.com/Massaly2609/mon-portfolio) | Mon site portfolio | React, TypeScript |
 
-Les règles que je me suis données : des aplats sans dégradé ni halo, des icônes Lucide, des arrondis qui suivent la hiérarchie, aucun badge inutile, aucune carte posée dans une carte, aucune animation en boucle. Chaque page est vérifiée sur téléphone (375 px) et sur ordinateur, en thème clair et en thème sombre.
+### Cours et sites d'entraînement (Master 1, UASZ)
 
-**Sécurité**
+| Projet | Ce que c'est |
+| --- | --- |
+| [Web Services](https://github.com/Massaly2609/web-services-uasz) · [site](https://massaly2609.github.io/web-services-uasz/) | Exposés et TP : XML-RPC, JSON-RPC, gRPC… Backends Spring Boot, clients React et Vue, tests Postman |
+| [Codelabs Android](https://github.com/Massaly2609/codelab-android-uasz) · [site](https://massaly2609.github.io/codelab-android-uasz/) | Chaque TP Android refait pas à pas, avec captures de l'émulateur et quiz |
+| [Codelab Spring Boot](https://github.com/Massaly2609/codelab-spring-boot-uasz) · [site](https://massaly2609.github.io/codelab-spring-boot-uasz/) | Une API de gestion des étudiants construite en 14 étapes |
+| [Formats et données](https://github.com/Massaly2609/formats-donnees-revision) · [site](https://massaly2609.github.io/formats-donnees-revision/) | Site de révision : cours, TD et TP corrigés, QCM de 68 questions |
+| [Java avancé](https://github.com/Massaly2609/TP1_Java_Avancce_M1_GL_complet) | TP exceptions et collections, POO, génération de Java à partir d'UML |
 
-- Un audit en 14 points du frontend et du backend, suivi des corrections avec l'équipe backend.
-- Les niveaux d'accès du produit : un compte et un abonnement pour les données réservées, avec un plafond sur les alertes.
-- Une connexion qui s'ouvre en fenêtre, sur la page qu'on regardait.
+### GitHub Stats
 
-**Des données réelles à la place des chiffres de démonstration**
+[![GitHub Streak](https://streak-stats.demolab.com?user=Massaly2609&theme=dracula&locale=fr)](https://git.io/streak-stats)
 
-- Les exports EDEN de la BCEAO : inflation mesurée, bulletins annuels, décomposition de l'inflation, finances publiques de l'UEMOA.
-- La courbe des taux UMOA-Titres, avec un connecteur qui lit la page du site.
-- 22 rendements réels d'Eurobonds sur la page Marchés, et les taux directeurs (en séparant le taux décidé du taux constaté).
-- Aujourd'hui, 14 des 24 indicateurs sont remplis par des sources mesurées.
+[![Langages les plus utilisés](https://github-readme-stats.vercel.app/api/top-langs/?username=Massaly2609&layout=compact&theme=transparent&hide_border=true&locale=fr)](https://github.com/anuraghazra/github-readme-stats)
 
-**Finitions**
-
-- Plus un seul bouton qui ne fait rien : Partager, PDF et Enregistrer fonctionnent, les liens sans destination ont été retirés.
-- Graphiques et tableaux qui tiennent dans leur cadre sur téléphone.
-- Mise en ligne sur GitHub Pages, consultable sans rien installer.
-
----
-
-### Statistiques GitHub
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Massaly2609&theme=dracula&locale=fr&hide_border=true" alt="Série de contributions" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Massaly2609&layout=compact&theme=dracula&hide_border=true&locale=fr" alt="Langages les plus utilisés" height="165">
-</p>
+![Open Source Love](https://badges.frapsoft.com/os/v1/open-source.svg?v=103)
